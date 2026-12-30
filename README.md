@@ -8,7 +8,7 @@
 💻 Coding | 🚀 Building Projects | 📊 Exploring Data Analytics
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/navinkumarg101-crypto)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/navin-kumar-gupta-641905438/)
 </div>
 
 ---
